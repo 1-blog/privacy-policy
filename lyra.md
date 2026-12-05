@@ -2,75 +2,42 @@
 
 **Last updated:** December 5, 2026
 
-This Privacy Policy describes Our policies and procedures on the collection, use, and disclosure of Your information when You use the Service and tells You about Your privacy rights.
+Lyra ("we", "us", or "our") is a song identification application operated from Nepal. We do not require user accounts, track you, or operate cloud servers to store your personal information.
 
-We use Your data solely to provide the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy.
+## 1. Information We Process
 
-## 1. Definitions
+* **Audio Data:** When you tap to listen or upload an audio file, Lyra captures that audio solely to identify the track.
+* **Local Song History:** Your recently identified songs are saved locally on your device for your convenience. This history never leaves your device.
+* **Custom Gemini API Key (Optional):** If you choose to enter your own Google Gemini API key, it is stored locally on your device and used only to authenticate your direct requests to Google. We never see, collect, or transmit your key to our own servers.
 
-* **Application:** Refers to **Lyra**, the song finder software program provided by the Company.
-* **Company:** (referred to as "the Company", "We", "Us" or "Our") refers to **Lyra**, Nepal.
-* **Service:** Refers to the Application.
-* **Service Provider:** Refers to third-party companies (specifically **Google**) employed by the Company to facilitate the Service.
+## 2. Third-Party Processing (Google Gemini)
 
-## 2. Types of Data Collected
+To identify songs, your live audio snippet or uploaded file is transmitted securely (via HTTPS) to **Google's Gemini API** (either through our service integration or your own configured API key). Temporary audio is discarded immediately after the match completes.
 
-### Audio Data
-
-Lyra does **not** require an account and does **not** store any personal profile or search history. To identify a song, You may provide audio through one of two methods:
-
-* **Live Audio Recordings:** Short snippets of ambient audio captured through Your device's microphone when You tap to listen and identify a song.
-* **Uploaded Audio Files:** Existing audio files You select from Your device's storage to identify a song.
-
-### Technical Data
-
-* The Application contacts Google's servers to analyze the audio recording or uploaded audio file and identify the matching song (see Section 4).
-
-## 3. How We Use Your Data
-
-The Company uses your data strictly for a single purpose:
-
-* **To provide the Service:** Sending Your live audio recording or uploaded audio file to Google's AI so it can identify the song title, artist, and track details, and displaying the result on Your screen.
-
-## 4. Third-Party Services
-
-### Google AI (Gemini)
-
-When You record live audio or upload an audio file to identify a song, that audio data is sent to **Google's Gemini API** so that the music or lyrics can be recognized automatically. This audio data is processed by Google in accordance with their privacy policy and API terms:
+Google processes this audio under its own policies:
 
 * [Google Privacy & Terms](https://policies.google.com/privacy)
 
-> Please avoid recording near private conversations or sensitive background audio, or uploading audio files containing private information that You do not wish to share with Google.
+> **Tip:** Avoid recording near private conversations or uploading audio files containing sensitive personal information.
 
-## 5. Data Storage and Location
+## 3. Data Retention & Deletion
 
-* **We do not store any of Your data—locally or in the cloud.** Lyra does **not** save search history, song matches, or user profiles on Your device, nor does the Company operate any server or cloud database to store Your audio files.
-* The only data that ever leaves Your device is the audio clip or file sent to Google when You actively initiate a song search. Once the match is displayed on Your screen, the temporary audio is discarded and nothing is retained.
+* **Servers / Cloud:** Zero retention. We do not store audio files, song history, or API keys on any external server.
+* **On Your Device:** You have full control over your local data. You can clear your song history, remove your custom API key, or wipe all app data anytime through the app's settings, your device's app storage settings, or by uninstalling Lyra.
 
-## 6. Data Retention and Deletion
+## 4. App Permissions
 
-* **Retention:** Zero retention. Temporary live recordings are discarded immediately after the song lookup completes, and identified songs are shown only for the active session on Your screen without being saved.
-* **Deletion:** Because Lyra stores nothing on Your device or on any server, there is no stored user data or history to delete. Closing the result screen or closing the Application clears the current session completely.
+* **Microphone:** Requested only when you actively record live audio to identify a song.
+* **Storage / Media Library:** Requested only when you select an audio file from your device for identification.
 
-## 7. Permissions Used
+## 5. Children's Privacy
 
-* **Microphone:** Used only when You actively press the button to record live audio and identify a song. Requested at the moment of use.
-* **Storage / Media Library:** Used only when You choose to upload an existing audio file from Your device for song identification.
+Lyra is not intended for children under 13, and we do not knowingly collect personal information from anyone under 13.
 
-## 8. Security of Your Data
+## 6. Changes to This Policy
 
-The security of Your data is important to Us. Because Lyra does not retain any audio files or history locally or remotely, Your exposure is minimized. Audio clips and files sent to Google for recognition are transmitted over secure (HTTPS) connections.
+We may update this Privacy Policy occasionally. Any changes will be posted on this page with an updated "Last updated" date.
 
-## 9. Children's Privacy
+## 7. Contact Us
 
-Our Service is not intended for use by children under the age of 13. We do not knowingly collect personal data from anyone under 13.
-
-## 10. Changes to this Privacy Policy
-
-We may update Our Privacy Policy from time to time. We will notify You of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.
-
-## 11. Contact Us
-
-If you have any questions about this Privacy Policy, You can contact us:
-
-* **By email:** balibabu403@gmail.com
+If you have questions about this Privacy Policy, contact us at **balibabu403@gmail.com**.
