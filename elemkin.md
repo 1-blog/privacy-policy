@@ -2,7 +2,7 @@
 
 **Last Updated:** December 26, 2026
 
-This Privacy Policy describes how **Elemkin** (developed by **[Your Name / Developer Name]**) handles information when you use our mobile game.
+This Privacy Policy describes how **Elemkin** (developed by **Digi Therapy**) handles information when you use our mobile game.
 
 ## 1. No Data Collection
 **Elemkin** is a completely offline game. We do **not** collect, store, transmit, or share any personal data or personally identifiable information (PII). 
